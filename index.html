@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Business Accountants' Institution</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Business Accountants' Institution (BAI), Lahore. Affordable education in Equity Businesses Accounting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&family=Noto+Naskh+Arabic:wght@600&display=swap">
+<style>
+/* Layout: the page is one landscape. Sky at the top, through morning haze, down to meadow and forest at the footer. */
+:root {
+  --sky: #6fbfea;
+  --sky-deep: #3d9fd6;
+  --haze: #dcf1fc;
+  --meadow: #e3f3d8;
+  --leaf: #5aa95b;
+  --forest: #1d5631;
+  --ink: #10324a;
+  --ink-soft: #46637a;
+  --card: rgba(255,255,255,.82);
+  --card-solid: #ffffff;
+  --line: rgba(16,50,74,.12);
+  --accent: #1d6b3b;
+  --on-accent: #ffffff;
+  --cloud: rgba(255,255,255,.9);
+  --hill-1: #8fcf7e;
+  --hill-2: #5aa95b;
+  --footer-ink: #e9f6e4;
+
+  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --f-mark: "Noto Naskh Arabic", "Segoe UI", serif;
+
+  --step--1: .9rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.3rem;
+  --step-2: 1.7rem;
+  --step-3: clamp(2rem, 4.5vw, 2.8rem);
+  --step-4: clamp(2.4rem, 7vw, 4.6rem);
+  --radius: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --sky: #0e2742; --sky-deep: #1b4a73; --haze: #132f48; --meadow: #12301f;
+    --leaf: #3f8f4a; --forest: #0a2113; --ink: #e5f1f8; --ink-soft: #a9c2d2;
+    --card: rgba(12,30,44,.72); --card-solid: #10283a; --line: rgba(229,241,248,.14);
+    --accent: #79d08a; --on-accent: #08240f; --cloud: rgba(200,225,245,.18);
+    --hill-1: #1f4f2c; --hill-2: #143a20; --footer-ink: #cfe8d4;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --sky: #0e2742; --sky-deep: #1b4a73; --haze: #132f48; --meadow: #12301f;
+  --leaf: #3f8f4a; --forest: #0a2113; --ink: #e5f1f8; --ink-soft: #a9c2d2;
+  --card: rgba(12,30,44,.72); --card-solid: #10283a; --line: rgba(229,241,248,.14);
+  --accent: #79d08a; --on-accent: #08240f; --cloud: rgba(200,225,245,.18);
+  --hill-1: #1f4f2c; --hill-2: #143a20; --footer-ink: #cfe8d4;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+body {
+  background: var(--forest);
+  color: var(--ink);
+  font: 400 var(--step-0)/1.6 var(--f-body);
+}
+.land {
+  background: linear-gradient(180deg, var(--sky) 0%, var(--haze) 28%, var(--haze) 42%, var(--meadow) 72%, var(--meadow) 100%);
+}
+.wrap {
+  max-width: 1120px; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3 { font-family: var(--f-display); line-height: 1.1; text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+h2 { font-size: var(--step-3); font-weight: 800; }
+h3 { font-size: var(--step-1); font-weight: 700; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.eyebrow { font: 700 var(--step--1)/1 var(--f-body); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+.lede { font-size: var(--step-1); color: var(--ink-soft); max-width: 60ch; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative; overflow: hidden;
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 1rem);
+  padding-bottom: 5.5rem;
+}
+.cloud { position: absolute; border-radius: 999px; background: var(--cloud); filter: blur(2px); pointer-events: none; animation: drift 38s linear infinite alternate; }
+.cloud::before, .cloud::after { content: ""; position: absolute; background: inherit; border-radius: 50%; }
+.cloud.c1 { width: 220px; height: 54px; top: 120px; left: -40px; }
+.cloud.c1::before { width: 100px; height: 90px; top: -44px; left: 40px; }
+.cloud.c1::after { width: 80px; height: 70px; top: -30px; left: 120px; }
+.cloud.c2 { width: 280px; height: 64px; top: 70px; right: 4%; animation-duration: 46s; }
+.cloud.c2::before { width: 130px; height: 110px; top: -56px; left: 60px; }
+.cloud.c2::after { width: 90px; height: 80px; top: -36px; left: 160px; }
+.cloud.c3 { width: 160px; height: 40px; top: 330px; right: 22%; opacity: .7; animation-duration: 52s; }
+.cloud.c3::before { width: 70px; height: 64px; top: -32px; left: 36px; }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(60px); } }
+
+.nav { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .75rem; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
+.mark {
+  width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+  background: var(--card-solid); color: var(--sky-deep); border: 1px solid var(--line);
+  font: 600 30px/1 var(--f-mark); padding-bottom: 8px;
+}
+.brand b { font: 800 1.25rem/1 var(--f-display); letter-spacing: .02em; }
+.brand small { display: block; font-size: .8rem; color: var(--ink-soft); }
+.links { display: flex; gap: .25rem; list-style: none; margin: 0; padding: 0; overflow-x: auto; max-width: 100%; }
+.links a { display: block; padding: .5rem .8rem; border-radius: 999px; text-decoration: none; font-weight: 600; white-space: nowrap; }
+.links a:hover { background: var(--card); }
+
+.hero-body { position: relative; z-index: 2; display: grid; grid-template-columns: 1.25fr .9fr; gap: 3rem; align-items: center; padding-top: 3.5rem; }
+.hero-body > * { min-width: 0; }
+.hero h1 { font-size: var(--step-4); font-weight: 800; }
+.hero h1 span { display: block; color: var(--sky-deep); }
+.tagline { margin-top: 1rem; font: 700 var(--step-2)/1.2 var(--f-display); color: var(--accent); }
+.hero .lede { margin-top: 1.1rem; }
+.ctas { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.8rem; }
+.btn { display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.35rem; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid transparent; transition: transform .15s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn.primary { background: var(--accent); color: var(--on-accent); }
+.btn.ghost { border-color: var(--ink); }
+
+.facts { background: var(--card); backdrop-filter: blur(6px); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; display: grid; gap: 1.1rem; }
+.facts div { display: grid; grid-template-columns: 7.5rem 1fr; gap: .75rem; align-items: baseline; }
+.facts dt { font-size: var(--step--1); font-weight: 700; color: var(--ink-soft); text-transform: uppercase; letter-spacing: .08em; }
+.facts dd { margin: 0; font-weight: 600; }
+.facts .big { font: 800 var(--step-2)/1 var(--f-display); }
+
+/* ---------- Sections ---------- */
+section { padding-block: 4.5rem; }
+.head { display: grid; gap: .8rem; margin-bottom: 2.2rem; }
+
+.about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; }
+.about-grid > * { min-width: 0; }
+.about-grid p + p { margin-top: 1rem; }
+.mvv { display: grid; gap: 1rem; }
+.mvv article { padding: 1.2rem 1.4rem; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); }
+.mvv h3 { font-size: var(--step-0); text-transform: uppercase; letter-spacing: .12em; color: var(--sky-deep); margin-bottom: .35rem; }
+.values { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .4rem; padding: 0; list-style: none; }
+.values li { padding: .2rem .7rem; border-radius: 999px; border: 1px solid var(--line); font-size: var(--step--1); font-weight: 600; }
+.regs { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.regs span { font-size: var(--step--1); font-weight: 700; padding: .35rem .75rem; border-radius: 8px; background: var(--card-solid); border: 1px solid var(--line); }
+.note { margin-top: 1.4rem; font-size: var(--step--1); color: var(--ink-soft); border-left: 3px solid var(--line); padding-left: .9rem; }
+
+/* Program ladder */
+.awards { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 2rem; }
+.awards span { padding: .5rem 1rem; border-radius: 999px; background: var(--card-solid); border: 1px solid var(--line); font-weight: 700; }
+.ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.step { position: relative; padding: 1.6rem 1.5rem 1.5rem; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); display: grid; gap: .6rem; align-content: start; }
+.step .lv { font: 800 3rem/1 var(--f-display); color: var(--leaf); }
+.step .q { font-weight: 700; color: var(--ink-soft); }
+.step ul { margin: .3rem 0 0; padding-left: 1.1rem; }
+.quick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2rem; }
+.quick div { padding: 1.2rem 1.4rem; border-top: 3px solid var(--leaf); }
+.quick b { display: block; font: 700 var(--step-1)/1.2 var(--f-display); margin-bottom: .3rem; }
+
+/* Courses */
+.courses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.course { padding: 1.6rem; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); display: grid; gap: .8rem; align-content: start; }
+.course .tag { font-size: var(--step--1); font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .1em; }
+.course ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; }
+.course li { font-size: .98rem; }
+
+/* Fees */
+.fee-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: start; }
+.fee-grid > * { min-width: 0; }
+.table-card { border-radius: var(--radius); background: var(--card-solid); border: 1px solid var(--line); overflow: hidden; }
+.table-card h3 { padding: 1.2rem 1.4rem .2rem; }
+.table-card .sub { padding: 0 1.4rem .8rem; color: var(--ink-soft); font-size: var(--step--1); }
+.tscroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: .6rem 1.4rem; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+th { font-size: var(--step--1); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); }
+td.amt, th.amt { text-align: right; white-space: nowrap; }
+td small { display: block; color: var(--ink-soft); font-size: .85rem; }
+tr.total td { font-weight: 700; background: var(--meadow); }
+tr.grand td { font: 800 1.15rem/1.3 var(--f-display); background: var(--accent); color: var(--on-accent); }
+.fee-strip { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; padding: 1.4rem 1.6rem; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); }
+.fee-strip .big { font: 800 var(--step-3)/1 var(--f-display); }
+.fee-strip p { color: var(--ink-soft); }
+
+/* Contact + footer */
+.hills { display: block; width: 100%; height: 120px; margin-top: 2rem; }
+.hills .h1 { fill: var(--hill-1); }
+.hills .h2 { fill: var(--hill-2); }
+.hills .h3 { fill: var(--forest); }
+.contact { background: var(--forest); color: var(--footer-ink); padding-block: 1rem 3.5rem; }
+.contact h2 { color: #fff; }
+.contact-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; margin-top: 1.5rem; }
+.contact-grid > * { min-width: 0; }
+.clist { display: grid; gap: 1rem; margin: 0; }
+.clist div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; }
+.clist dt { font-weight: 700; text-transform: uppercase; letter-spacing: .1em; font-size: var(--step--1); opacity: .75; }
+.clist dd { margin: 0; overflow-wrap: anywhere; font-weight: 600; }
+.copy { margin-left: .5rem; font: 600 .8rem/1 var(--f-body); padding: .3rem .6rem; border-radius: 999px; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; }
+.enquiry { display: grid; gap: .8rem; padding: 1.5rem; border-radius: var(--radius); background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); }
+.enquiry label { font-weight: 600; font-size: var(--step--1); display: grid; gap: .3rem; }
+.enquiry input, .enquiry select { font: inherit; padding: .65rem .8rem; border-radius: 10px; border: 1px solid rgba(255,255,255,.25); background: rgba(0,0,0,.18); color: var(--footer-ink); }
+.enquiry button { font: 700 1rem var(--f-body); padding: .8rem; border-radius: 999px; border: 0; background: #e9f6e4; color: #12391f; cursor: pointer; }
+.enquiry .msg { font-size: var(--step--1); opacity: .85; }
+.placeholder { font-size: var(--step--1); opacity: .7; font-style: italic; }
+.foot { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.15); display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; font-size: var(--step--1); opacity: .8; }
+
+@media (max-width: 860px) {
+  .hero-body, .about-grid, .fee-grid, .contact-grid { grid-template-columns: 1fr; }
+  .ladder, .courses, .quick { grid-template-columns: 1fr; }
+  .hero-body { padding-top: 2rem; gap: 2rem; }
+  section { padding-block: 3.2rem; }
+}
+@media (max-width: 480px) {
+  .facts div, .clist div { grid-template-columns: 1fr; gap: .15rem; }
+  th, td { padding-inline: 1rem; }
+}
+</style>
+
+</head>
+<body>
+<div class="land">
+  <header class="hero" id="top">
+    <div class="cloud c1" aria-hidden="true"></div>
+    <div class="cloud c2" aria-hidden="true"></div>
+    <div class="cloud c3" aria-hidden="true"></div>
+    <div class="wrap">
+      <nav class="nav" aria-label="Main">
+        <a class="brand" href="#top">
+          <span class="mark" aria-hidden="true">ب</span>
+          <span><b>BAI</b><small>Business Accountants' Institution</small></span>
+        </a>
+        <ul class="links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#fees">Fees</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="hero-body">
+        <div>
+          <p class="eyebrow">Lahore · Est. 2021</p>
+          <h1>Business Accountants' <span>Institution</span></h1>
+          <p class="tagline">Mind The 1's Business</p>
+          <p class="lede">Affordable education in Equity Businesses Accounting. Learn to register, record and stay compliant, from the first NTN to the final tax return.</p>
+          <div class="ctas">
+            <a class="btn primary" href="#contact">Enquire about admission</a>
+            <a class="btn ghost" href="#fees">See the fee structure</a>
+          </div>
+        </div>
+        <dl class="facts">
+          <div><dt>Program</dt><dd>Equity Business Accountant (EBA)</dd></div>
+          <div><dt>Duration</dt><dd><span class="big">1</span> year</dd></div>
+          <div><dt>Eligibility</dt><dd>No age limit and no prior qualification needed</dd></div>
+          <div><dt>Classes</dt><dd>07:30 to 09:00 PM</dd></div>
+        </dl>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="head">
+          <p class="eyebrow">About BAI</p>
+          <h2>Teaching the business of accounting, one business at a time</h2>
+        </div>
+        <p>Business Accountants' Institution (BAI) was incorporated in 2021 in Pakistan as a Single Member Company (SMC-Private). It was formed to provide high-quality education, training and practice in business accounting, through teaching and continuous guidance, focused on Equity Businesses Accounting (EBA).</p>
+        <p>The EBA program is different in design, structure, scope, content and examinations from programs offered by others.</p>
+        <div class="regs" aria-label="Registrations">
+          <span>SECP · Companies Act, 2017</span>
+          <span>FBR · Income Tax Ordinance, 2001</span>
+          <span>IPO-Pakistan · Registered trademarks</span>
+        </div>
+        <p class="note">BAI is independent of any national or international institute and is not affiliated with any university. It is not a university and does not confer degrees as defined in the Higher Education Commission Ordinance, 2002.</p>
+      </div>
+      <div class="mvv">
+        <article><h3>Mission</h3><p>Affordable Education in Equity Businesses Accounting.</p></article>
+        <article><h3>Vision</h3><p>Aim bringing convenience to Accountability and Equality.</p></article>
+        <article>
+          <h3>Core values</h3>
+          <ul class="values">
+            <li>Morality</li><li>Truth</li><li>Honesty</li><li>Trust</li><li>Reliability</li><li>Responsibility</li><li>Integrity</li><li>Loyalty</li><li>Fairness</li><li>Respect</li><li>Peace</li><li>Kindness</li><li>Transparency</li><li>Independence</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="program">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Professional program</p>
+        <h2>Equity Business Accountant (EBA)</h2>
+        <p class="lede">Three levels, with three subject papers at each level. You move from knowing what and why, to knowing how and who.</p>
+      </div>
+      <div class="awards" aria-label="Awards">
+        <span>Business Accounting Diploma</span>
+        <span>Business Accounting Certificate</span>
+        <span>Equity Business Accountant Certification</span>
+      </div>
+      <ol class="ladder" style="list-style:none;padding:0;margin:0">
+        <li class="step">
+          <span class="lv">1</span>
+          <h3>Awareness &amp; Knowledge</h3>
+          <p class="q">What &amp; Why</p>
+          <p>9 lectures over 3 months</p>
+        </li>
+        <li class="step">
+          <span class="lv">2</span>
+          <h3>Ability &amp; Skills</h3>
+          <p class="q">When &amp; Where</p>
+          <p>15 lectures over 3 months</p>
+        </li>
+        <li class="step">
+          <span class="lv">3</span>
+          <h3>Competence &amp; Expertise</h3>
+          <p class="q">How &amp; Who</p>
+          <p>21 lectures over 6 months</p>
+        </li>
+      </ol>
+      <div class="quick">
+        <div><b>No barriers to entry</b>No age limit and no prior qualification is needed for admission.</div>
+        <div><b>One year</b>The full program runs for one year. Each lecture is 1 hour 15 minutes.</div>
+        <div><b>Exemptions</b>Prior professional qualifications, skills, practical experience, or membership of an IFAC-registered body may earn waivers from some subjects.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">The three papers</p>
+        <h2>Identity, responsibility, compliance</h2>
+        <p class="lede">Every level covers the same three subjects in more depth: how a business becomes legal, how it keeps its records, and how it meets its tax liabilities.</p>
+      </div>
+      <div class="courses">
+        <article class="course">
+          <span class="tag">Business legalities</span>
+          <h3>Business Identity</h3>
+          <p>Registering persons and businesses with federal, provincial and district governments: sole proprietors, AOPs and partnerships, companies, NGOs and NPOs.</p>
+          <ul>
+            <li>FBR: NTN, Sales Tax (STRN) and PRA registration</li>
+            <li>SECP: SMC, private and public companies, Section 42 NPOs, LLPs</li>
+            <li>Registrar of Firms and Joint Stock Companies</li>
+            <li>PSW importer/exporter, LCCI, DTS travel agency, IPO trademarks</li>
+          </ul>
+        </article>
+        <article class="course">
+          <span class="tag">Business records</span>
+          <h3>Business Responsibility</h3>
+          <p>Recording business transactions, accounting and auditing, including Islamic Accounting Standards.</p>
+          <ul>
+            <li>International Accounting Standards (IAS)</li>
+            <li>International Financial Reporting Standards (IFRS)</li>
+            <li>International Standards on Auditing (ISA)</li>
+            <li>Generally Accepted Accounting Principles (GAAP)</li>
+          </ul>
+        </article>
+        <article class="course">
+          <span class="tag">Business liabilities</span>
+          <h3>Business Compliance</h3>
+          <p>Taxation: federal and provincial, direct and indirect, inland and cross-border, withholding and advance tax.</p>
+          <ul>
+            <li>Federal: FBR income tax and sales tax</li>
+            <li>Provincial: PRA sales tax on services</li>
+            <li>Punjab Agricultural Income Tax</li>
+            <li>Customs duty, federal excise, CGT, WWF, WPPF, CVT</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="fees">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Fee structure · Pak Rs.</p>
+        <h2>Clear fees, in multiples of 1,111</h2>
+        <p class="lede">Admission and examination fees are listed separately from coaching, which is charged per lecture at Rs. 1,111.</p>
+      </div>
+      <div class="fee-grid">
+        <div class="table-card">
+          <h3>Admission &amp; examinations</h3>
+          <p class="sub">Three papers per level</p>
+          <div class="tscroll">
+            <table>
+              <thead><tr><th>Item</th><th class="amt">Rs.</th></tr></thead>
+              <tbody>
+                <tr><td>Registration / Admission fee</td><td class="amt">3,333</td></tr>
+                <tr><td>Exam: Awareness &amp; Knowledge<small>3 papers × 1,111</small></td><td class="amt">3,333</td></tr>
+                <tr><td>Exam: Ability &amp; Skills<small>3 papers × 2,222</small></td><td class="amt">6,666</td></tr>
+                <tr><td>Exam: Competence &amp; Expertise<small>3 papers × 3,333</small></td><td class="amt">9,999</td></tr>
+                <tr class="total"><td>Exam fee total</td><td class="amt">19,998</td></tr>
+                <tr><td>Script / Certificate fee</td><td class="amt">2,222</td></tr>
+                <tr><td>Membership fee</td><td class="amt">2,222</td></tr>
+                <tr><td>Annual subscription</td><td class="amt">2,222</td></tr>
+                <tr class="grand"><td>Total</td><td class="amt">29,997</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="table-card">
+          <h3>Coaching</h3>
+          <p class="sub">Rs. 1,111 per lecture · 1 hour 15 minutes each</p>
+          <div class="tscroll">
+            <table>
+              <thead><tr><th>Level</th><th class="amt">Rs.</th></tr></thead>
+              <tbody>
+                <tr><td>Awareness &amp; Knowledge<small>9 lectures · 3 months</small></td><td class="amt">9,999</td></tr>
+                <tr><td>Ability &amp; Skills<small>15 lectures · 3 months</small></td><td class="amt">16,665</td></tr>
+                <tr><td>Competence &amp; Expertise<small>21 lectures · 6 months</small></td><td class="amt">23,331</td></tr>
+                <tr class="grand"><td>Coaching total</td><td class="amt">49,995</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="fee-strip">
+        <div>
+          <p>Complete program, with coaching</p>
+          <span class="big num">Rs. 79,992</span>
+        </div>
+        <a class="btn primary" href="#contact">Ask about admission</a>
+      </div>
+    </div>
+  </section>
+
+  <svg class="hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="h1" d="M0 70 C 240 20 420 30 640 60 S 1080 10 1440 50 V120 H0Z"/>
+    <path class="h2" d="M0 95 C 300 55 520 70 760 88 S 1180 50 1440 80 V120 H0Z"/>
+    <path class="h3" d="M0 112 C 360 96 720 104 1080 100 S 1320 106 1440 104 V120 H0Z"/>
+  </svg>
+</div>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow" style="color:inherit;opacity:.75">Visit or call</p>
+    <h2>Start your admission</h2>
+    <div class="contact-grid">
+      <dl class="clist">
+        <div><dt>Phone</dt><dd><span id="phone">+92 313 8097181</span><button class="copy" type="button" data-copy="phone">Copy</button></dd></div>
+        <div><dt>Email</dt><dd><span id="email">hameedrazakhan@yahoo.com</span><button class="copy" type="button" data-copy="email">Copy</button></dd></div>
+        <div><dt>Website</dt><dd>www.bai.org.pk</dd></div>
+        <div><dt>Address</dt><dd>A-61-COM, Central Park Housing Scheme, Ferozepur Road, Lahore, Punjab, Pakistan</dd></div>
+        <div><dt>Timings</dt><dd>07:30 to 09:00 PM</dd></div>
+      </dl>
+      <form class="enquiry" id="enquiry">
+        <h3>Admission enquiry</h3>
+        <label for="q-name">Full name<input id="q-name" name="name" required autocomplete="name"></label>
+        <label for="q-phone">Phone or WhatsApp<input id="q-phone" name="phone" required inputmode="tel" autocomplete="tel"></label>
+        <label for="q-level">Interested in
+          <select id="q-level" name="level">
+            <option>Full EBA program</option>
+            <option>Awareness &amp; Knowledge</option>
+            <option>Ability &amp; Skills</option>
+            <option>Competence &amp; Expertise</option>
+            <option>Exemptions / waivers</option>
+          </select>
+        </label>
+        <button type="submit">Send enquiry</button>
+        <p class="msg" id="q-msg" role="status">[Placeholder: connect this form to the client's email or WhatsApp when the site goes live.]</p>
+      </form>
+    </div>
+    <div class="foot">
+      <span>© Business Accountants' Institution (SMC-Private) Ltd.</span>
+      <span>Mind The 1's Business</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var el = document.getElementById(b.dataset.copy);
+    var text = el.textContent;
+    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); };
+    try {
+      navigator.clipboard.writeText(text).then(done, function () { selectText(el); });
+    } catch (e) { selectText(el); }
+  });
+});
+function selectText(el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+document.getElementById('enquiry').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('q-msg').textContent = 'Preview only: this form is not connected yet, so nothing was sent.';
+});
+</script>
+</body>
+</html>
